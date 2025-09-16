@@ -20,7 +20,7 @@ def is_valid_ghana_number(number):
 
     valid_prefixes = {
         "024": "MTN", "025": "MTN", "053": "MTN", "054": "MTN", "055": "MTN", "059": "MTN",
-        "020": "Vodafone", "050": "Vodafone",
+        "020": "Telecel", "050": "Telecel",
         "026": "AirtelTigo", "027": "AirtelTigo", "056": "AirtelTigo", "057": "AirtelTigo",
         "023": "Glo",
         "028": "Expresso"
